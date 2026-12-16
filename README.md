@@ -18,7 +18,7 @@
 
 | 프로젝트 | 내용 | 역할 |
 |---|---|---|
-| **FIVE_EYES**<br><sub>2026.10 – 2026.12 · 5명</sub> | **네트워크 보안 · SIEM · 엔드포인트**<br>가상 공항 업무 포털을 대상으로 공격 시험 → 방화벽(pfSense) → IPS(Suricata) → SIEM(Splunk) → SOC 대시보드로 이어지는 위협 탐지·대응 체계 구축. 웹 요청 위험도를 판정하는 AI 모델과 CrowdStrike Falcon 단말 탐지를 연동<br><sub>팀 저장소 비공개</sub> | 팀장<br>메인 서버 구축, 인프라 통합, SOC 대시보드, AI 위험도 판정 모델 |
+| **FIVE_EYES**<br><sub>2026.10 – 2026.12 · 5명</sub> | **네트워크 보안 · SIEM · 엔드포인트**<br>가상 공항 업무 포털을 대상으로 공격 시험 → 방화벽(pfSense) → IPS(Suricata) → SIEM(Splunk) → SOC 대시보드로 이어지는 위협 탐지·대응 체계 구축. 웹 요청 위험도를 판정하는 AI 모델과 CrowdStrike Falcon 단말 탐지를 연동<br><sub>[SOC 대시보드](https://github.com/MinHyeok39/FIVE_EYES-Dashboard) · [AI 위험도 판정 모델](https://github.com/MinHyeok39/FIVE_EYES-AI-Model)</sub> | 팀장<br>메인 서버 구축, 인프라 통합, SOC 대시보드, AI 위험도 판정 모델 |
 | **[vuln-radar](https://github.com/MinHyeok39/vuln-radar)**<br><sub>2026.12 · 개인</sub> | **취약점 관리 · LLM 보안**<br>CISA KEV·NVD·EPSS에서 신규 취약점을 수집해 자산 버전과 맞추고, 우선순위를 매겨 슬랙으로 알리는 봇. LLM 요약 기능을 promptfoo로 공격해 OWASP LLM Top 10 기반 공격 28건의 성공률을 68%에서 0%로 낮춤<br><sub>[대시보드](https://minhyeok39.github.io/vuln-radar/)</sub> | 개인 프로젝트<br>설계·개발 전체 |
 | **[AI_Scanner](https://github.com/MinHyeok39/AI_Scanner)**<br><sub>2026.08 · REDRED</sub> | **웹 취약점 진단**<br>웹 취약점 후보를 찾고 담당자 검토를 거쳐 진단 보고서와 시큐어코딩 가이드를 만드는 도구 | 팀장<br>AI Scanner 개발, 대시보드 연동 |
 | **[ShieldChat](https://github.com/MinHyeok39/ShieldChat)**<br><sub>2026.07 · 8명</sub> | **DLP · AI 보안**<br>사내 메신저 민감정보 유출 방지. 규칙, ML/DL, LLM 순서로 판단하는 계층형 탐지 | ML/DL/LLM 파트<br>1차 탐지 규칙 필터 설계·개선 |
