@@ -8,8 +8,8 @@
 
 ## About
 
-- 컴퓨터공학을 전공했고, SK쉴더스 루키즈(정보보안, 네트워크·웹·AI 보안)교육 수료
-- 방화벽·IPS·SIEM을 연동한 위협 탐지 환경과 웹 취약점 진단 도구를 구축.
+- 컴퓨터공학을 전공했고, SK쉴더스 루키즈(정보보안, 네트워크·웹·AI 보안) 교육 수료
+- 방화벽·IPS·SIEM을 연동한 위협 탐지 환경, 웹 취약점 진단 도구, 공개 취약점 알림 봇을 구축.
 
 <br>
 
@@ -18,7 +18,7 @@
 | 프로젝트 | 내용 | 역할 |
 |---|---|---|
 | **[FIVE_EYES](https://github.com/MinHyeok39/FIVE_EYES)**<br><sub>2026.10 – 2026.12 · 5명</sub> | **네트워크 보안 · SIEM · 엔드포인트**<br>가상 공항 업무 포털을 대상으로 공격 시험 → 방화벽(pfSense) → IPS(Suricata) → SIEM(Splunk) → SOC 대시보드로 이어지는 위협 탐지·대응 체계 구축. 웹 요청 위험도를 판정하는 AI 모델과 CrowdStrike Falcon 단말 탐지를 연동 | 팀장<br>메인 서버 구축, 인프라 통합, SOC 대시보드, AI 위험도 판정 모델 |
-| **[vuln-radar](https://github.com/MinHyeok39/vuln-radar)**<br><sub>2026.12 · 개인</sub> | **취약점 관리 · LLM 보안**<br>CISA KEV·NVD·EPSS에서 신규 취약점을 수집해 자산 버전과 맞추고, 우선순위를 매겨 슬랙으로 알리는 봇. LLM 요약 기능을 promptfoo로 공격해 OWASP LLM Top 10 기반 공격 28건의 성공률을 68%에서 0%로 낮춤<br><sub>[대시보드](https://minhyeok39.github.io/vuln-radar/)</sub> | 개인 프로젝트<br>설계·개발 전체 |
+| **[vuln-radar](https://github.com/MinHyeok39/Vuln-radar)**<br><sub>2026.12 · 개인</sub> | **취약점 관리 · LLM 보안**<br>CISA KEV·NVD·EPSS에서 신규 취약점을 수집해 자산 버전과 맞추고, 우선순위를 매겨 슬랙으로 알리는 봇. LLM 요약 기능을 promptfoo로 공격해 OWASP LLM Top 10 기반 공격 28건의 성공률을 68%에서 0%로 낮춤<br><sub>[대시보드](https://minhyeok39.github.io/Vuln-radar/)</sub> | 개인 프로젝트<br>설계·개발 전체 |
 | **[AI_Scanner](https://github.com/MinHyeok39/AI_Scanner)**<br><sub>2026.08 · REDRED</sub> | **웹 취약점 진단**<br>웹 취약점 후보를 찾고 담당자 검토를 거쳐 진단 보고서와 시큐어코딩 가이드를 만드는 도구 | 팀장<br>AI Scanner 개발, 대시보드 연동 |
 | **[ai-smart-alarm](https://github.com/MinHyeok39/ai-smart-alarm)**<br><sub>2025.09 – 2025.11 · 3명</sub> | **모바일 앱 · ML**<br>수면 기록으로 알람 강도를 예측하는 Flutter 앱 (FastAPI, LightGBM·LSTM) | 팀장<br>Firebase 연결, Firestore 저장 코드 초기 구현 |
 
@@ -35,9 +35,9 @@
 
 <br>
 
-## Blog
+## Links
 
-<a href="https://velog.io/@mh_security"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"/></a>
+<a href="https://www.linkedin.com/in/minhyeok39"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://velog.io/@mh_security"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"/></a>
 
 <a href="https://velog.io/@mh_security"><img src="https://velog-github-badge.vercel.app/badge/mh_security?theme=light&posts=3" alt="velog 최근 글"/></a>
 
